@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu — Sahara Sips</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Sahara Sips">
+        Sahara Sips
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" class="active">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="menu.html" class="nav-cta">Order Now</a></li>
+      </ul>
+      <div class="menu-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <section class="page-header">
+    <h1>Our Menu</h1>
+    <p>Freshly made, always delicious.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="category-filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="smoothies">Smoothies</button>
+        <button class="filter-btn" data-filter="juices">Juices</button>
+        <button class="filter-btn" data-filter="bowls">Bowls</button>
+        <button class="filter-btn" data-filter="boosters">Boosters</button>
+      </div>
+
+      <div class="menu-grid">
+        <div class="menu-card" data-category="smoothies">
+          <div class="menu-card-image orange">&#127817;</div>
+          <div class="menu-card-body">
+            <span class="badge popular">Bestseller</span>
+            <h3>Mango Tango</h3>
+            <p>Alphonso mango, banana, coconut milk, and a hint of lime</p>
+            <div class="menu-card-footer">
+              <span class="price">$7.50</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="smoothies">
+          <div class="menu-card-image green">&#127827;</div>
+          <div class="menu-card-body">
+            <span class="badge popular">Bestseller</span>
+            <h3>Green Goddess</h3>
+            <p>Spinach, kale, green apple, cucumber, ginger, and lemon</p>
+            <div class="menu-card-footer">
+              <span class="price">$8.00</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="smoothies">
+          <div class="menu-card-image purple">&#127809;</div>
+          <div class="menu-card-body">
+            <span class="badge new">New</span>
+            <h3>Berry Bliss</h3>
+            <p>Strawberry, blueberry, raspberry, banana, and almond milk</p>
+            <div class="menu-card-footer">
+              <span class="price">$8.50</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="smoothies">
+          <div class="menu-card-image yellow">&#127819;</div>
+          <div class="menu-card-body">
+            <h3>Tropical Sunrise</h3>
+            <p>Pineapple, mango, papaya, coconut cream, and a dash of turmeric</p>
+            <div class="menu-card-footer">
+              <span class="price">$8.00</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="smoothies">
+          <div class="menu-card-image pink">&#127825;</div>
+          <div class="menu-card-body">
+            <h3>Dragon's Kiss</h3>
+            <p>Pitaya (dragon fruit), strawberry, banana, and coconut water</p>
+            <div class="menu-card-footer">
+              <span class="price">$9.00</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="smoothies">
+          <div class="menu-card-image green">&#127822;</div>
+          <div class="menu-card-body">
+            <h3>Peanut Butter Cup</h3>
+            <p>Banana, cacao, peanut butter, oat milk, and a touch of honey</p>
+            <div class="menu-card-footer">
+              <span class="price">$8.50</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="juices">
+          <div class="menu-card-image orange">&#127818;</div>
+          <div class="menu-card-body">
+            <span class="badge popular">Bestseller</span>
+            <h3>Sunrise Citrus</h3>
+            <p>Fresh orange, carrot, lemon, and a hint of ginger</p>
+            <div class="menu-card-footer">
+              <span class="price">$6.50</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="juices">
+          <div class="menu-card-image pink">&#129364;</div>
+          <div class="menu-card-body">
+            <h3>Beetroot Bliss</h3>
+            <p>Beetroot, apple, carrot, celery, and lemon</p>
+            <div class="menu-card-footer">
+              <span class="price">$7.00</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="juices">
+          <div class="menu-card-image green">&#129361;</div>
+          <div class="menu-card-body">
+            <h3>Green Machine</h3>
+            <p>Cucumber, celery, green apple, spinach, parsley, and lemon</p>
+            <div class="menu-card-footer">
+              <span class="price">$7.00</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="juices">
+          <div class="menu-card-image yellow">&#127863;</div>
+          <div class="menu-card-body">
+            <span class="badge new">New</span>
+            <h3>Turmeric Glow</h3>
+            <p>Pineapple, orange, turmeric, black pepper, and coconut water</p>
+            <div class="menu-card-footer">
+              <span class="price">$7.50</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="bowls">
+          <div class="menu-card-image pink">&#127824;</div>
+          <div class="menu-card-body">
+            <span class="badge popular">Bestseller</span>
+            <h3>Acai Power Bowl</h3>
+            <p>Acai blended with banana, topped with granola, berries, and honey</p>
+            <div class="menu-card-footer">
+              <span class="price">$11.00</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="bowls">
+          <div class="menu-card-image purple">&#127808;</div>
+          <div class="menu-card-body">
+            <h3>Dragon Fruit Bowl</h3>
+            <p>Pitaya base topped with coconut, mango, chia seeds, and almonds</p>
+            <div class="menu-card-footer">
+              <span class="price">$11.50</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="bowls">
+          <div class="menu-card-image green">&#129388;</div>
+          <div class="menu-card-body">
+            <h3>Green Protein Bowl</h3>
+            <p>Spinach, banana, hemp seeds, topped with almonds and bee pollen</p>
+            <div class="menu-card-footer">
+              <span class="price">$12.00</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="boosters">
+          <div class="menu-card-image yellow">&#9889;</div>
+          <div class="menu-card-body">
+            <h3>Protein Boost</h3>
+            <p>Plant-based vanilla protein powder</p>
+            <div class="menu-card-footer">
+              <span class="price">$2.00</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="boosters">
+          <div class="menu-card-image green">&#127793;</div>
+          <div class="menu-card-body">
+            <span class="badge vegan">Vegan</span>
+            <h3>Spirulina Charge</h3>
+            <p>Spirulina powder blended into any drink</p>
+            <div class="menu-card-footer">
+              <span class="price">$2.50</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-card" data-category="boosters">
+          <div class="menu-card-image orange">&#127820;</div>
+          <div class="menu-card-body">
+            <h3>Ginger Shot</h3>
+            <p>Fresh ginger, lemon, cayenne — a spicy immunity kick</p>
+            <div class="menu-card-footer">
+              <span class="price">$3.00</span>
+              <button class="add-btn">+</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner">
+    <h2>Customize Your Drink</h2>
+    <p>Any smoothie can be made with your choice of milk, extra protein, or superfood add-ins.</p>
+    <a href="contact.html" class="btn btn-white">Get in Touch</a>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo">
+          <img src="images/logo.png" alt="Sahara Sips" style="height: 36px;">
+          Sahara Sips
+        </div>
+        <p>Handcrafted juices and smoothies made from the freshest ingredients. Taste the sunshine in every sip.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="menu.html">Menu</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hours</h4>
+        <ul class="footer-links">
+          <li>Mon — Fri: 7am — 8pm</li>
+          <li>Saturday: 8am — 9pm</li>
+          <li>Sunday: 9am — 6pm</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li>hello@saharasips.com</li>
+          <li>(555) 123-4567</li>
+          <li>123 Sunshine Blvd,<br>Miami, FL 33101</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2025 Sahara Sips. All rights reserved.</span>
+      <div class="social-links">
+        <a href="#" aria-label="Instagram">&#9990;</a>
+        <a href="#" aria-label="Facebook">&#9990;</a>
+        <a href="#" aria-label="Twitter">&#9990;</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
