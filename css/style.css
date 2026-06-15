@@ -442,6 +442,11 @@ nav {
   color: var(--accent-pink);
 }
 
+.badge.trending {
+  background: rgba(255, 217, 61, 0.15);
+  color: #B8860B;
+}
+
 .menu-card-body h3 {
   font-size: 1.15rem;
   margin-bottom: 6px;
